@@ -87,7 +87,7 @@ Le projet est divisé en deux parties :
 
 ### 🧑 Client
 - **Email :** `ali@test.com`
-- **Mot de passe :** (fourni en base de données)
+- **Mot de passe :** '12345'
 
 Fonctionnalités accessibles :
 - Tableau de bord client
@@ -99,7 +99,7 @@ Fonctionnalités accessibles :
 
 ### 🧑‍💼 Agent guichet
 - **Email :** `agent@gmail.com`
-- **Mot de passe :** (fourni en base de données)
+- **Mot de passe :** '12345'
 
 Fonctionnalités accessibles :
 - Ajout d’un nouveau client
